@@ -1,4 +1,4 @@
-FROM homeassistant/home-assistant:2026.11.3
+FROM homeassistant/home-assistant:2026.12.0
 
 LABEL maintainer="Anyshpm Chen <anyshpm@anyshpm.com>" \
       org.opencontainers.image.description="Home Assistant with telegram patch"
